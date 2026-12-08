@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#f4f6f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1216" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="生活助手">
+<title>生活助手</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css?v=1.3.0">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <h1 id="page-title">待办事项</h1>
+      <button class="icon-btn" id="settings-btn" aria-label="设置" title="设置">⚙️</button>
+    </header>
+    <main id="main" aria-live="polite"></main>
+    <nav class="tabbar" id="tabbar">
+      <button data-tab="todo" class="active"><span class="ico">✅</span><span>待办</span></button>
+      <button data-tab="puzzle"><span class="ico">💡</span><span>困惑</span></button>
+      <button data-tab="expense"><span class="ico">🧾</span><span>报销</span></button>
+      <button data-tab="trip"><span class="ico">🧳</span><span>出差</span></button>
+    </nav>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast"></div>
+  <script src="app.js?v=1.3.0"></script>
+</body>
+</html>
